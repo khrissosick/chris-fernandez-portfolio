@@ -1,0 +1,272 @@
+/* Hero Section */
+.hero-section {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, #27272a 0%, #000 50%, #27272a 100%);
+}
+
+.hero-gradient {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle at 20% 50%, rgba(255,255,255,0.03) 0%, transparent 50%), 
+                     radial-gradient(circle at 80% 80%, rgba(255,255,255,0.02) 0%, transparent 50%);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 10;
+  text-align: center;
+  padding: 0 1.5rem;
+}
+
+.hero-title {
+  font-size: 4.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.hero-subtitle {
+  font-size: 1.5rem;
+  color: #9ca3af;
+  margin-bottom: 3rem;
+  max-width: 42rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.hero-button {
+  padding: 0.75rem 2rem;
+  border: 1px solid white;
+  background: transparent;
+  color: white;
+  font-size: 1.125rem;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.hero-button:hover {
+  background: white;
+  color: black;
+}
+
+/* About Section */
+.about-section {
+  padding: 8rem 1.5rem;
+  background: #09090b;
+}
+
+.about-container {
+  max-width: 80rem;
+  margin: 0 auto;
+}
+
+.about-title {
+  font-size: 3.75rem;
+  margin-bottom: 3rem;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.about-image-container {
+  width: 100%;
+  aspect-ratio: 1;
+  position: relative;
+  overflow: hidden;
+}
+
+.about-image-bg {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, #3f3f46 0%, #18181b 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-image-circle {
+  width: 16rem;
+  height: 16rem;
+  background: #52525b;
+  border-radius: 9999px;
+  opacity: 0.2;
+}
+
+.about-image-text {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 6rem;
+  color: #52525b;
+}
+
+.about-text {
+  font-size: 1.125rem;
+  line-height: 1.75;
+  color: #d1d5db;
+}
+
+.about-paragraph {
+  margin-bottom: 1.5rem;
+}
+
+.about-highlight {
+  color: white;
+  font-weight: 600;
+}
+
+/* Preview Section */
+.preview-section {
+  padding: 8rem 1.5rem;
+}
+
+.preview-section-dark {
+  background: #09090b;
+}
+
+.preview-container {
+  max-width: 80rem;
+  margin: 0 auto;
+}
+
+.preview-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 3rem;
+}
+
+.preview-title {
+  font-size: 3.75rem;
+}
+
+.preview-link {
+  font-size: 1.125rem;
+}
+
+.preview-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+.preview-grid-videography {
+  grid-template-columns: repeat(2, 1fr);
+}
+.preview-card {
+  position: relative;
+  aspect-ratio: 4/5;
+  overflow: hidden;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.preview-card-video {
+  aspect-ratio: 16/9;
+}
+
+.preview-card-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.preview-card-content {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.preview-card-content-bottom {
+  align-items: flex-end;
+  padding: 1.5rem;
+}
+
+.preview-card-title {
+  font-size: 2.25rem;
+  z-index: 10;
+  transition: transform 0.3s;
+  color: white;
+  text-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+}
+
+.preview-card:hover .preview-card-title {
+  transform: scale(1.1);
+}
+
+.preview-card-play {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  transition: transform 0.3s;
+}
+
+.preview-card:hover .preview-card-play {
+  transform: scale(1.1);
+}
+
+/* Footer */
+.footer {
+  padding: 3rem 1.5rem;
+  border-top: 1px solid #27272a;
+}
+
+.footer-container {
+  max-width: 80rem;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.footer-text {
+  color: #6b7280;
+}
+
+/* Responsive */
+@media (min-width: 768px) {
+  .hero-title {
+    font-size: 9rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.5rem;
+  }
+
+  .about-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .preview-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .preview-grid-videography {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}

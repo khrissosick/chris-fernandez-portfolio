@@ -1,0 +1,35 @@
+.photography-page {
+  padding-top: 8rem;
+  padding-bottom: 5rem;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+.photography-container {
+  max-width: 80rem;
+  margin: 0 auto;
+}
+
+.photography-title {
+  font-size: 4.5rem;
+  margin-bottom: 5rem;
+}
+
+.photography-category {
+  margin-bottom: 8rem;
+}
+
+.photography-category-title {
+  font-size: 3rem;
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 768px) {
+  .photography-title {
+    font-size: 3rem;
+  }
+
+  .photography-category-title {
+    font-size: 2rem;
+  }
+}

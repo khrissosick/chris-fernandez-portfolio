@@ -1,0 +1,24 @@
+.video-carousel-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  width: 100%;
+}
+
+.video-carousel-item {
+  position: relative;
+  aspect-ratio: 16/9;
+  overflow: hidden;
+}
+
+.video-carousel-iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+@media (min-width: 768px) {
+  .video-carousel-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
